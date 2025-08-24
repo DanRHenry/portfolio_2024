@@ -21,7 +21,7 @@ const appList = [
     {
       name: "Meal Planner",
       description: "",
-      link: "https://danhenrydev.com/apps/shoppingList/client/index.html",
+      link: "https://danhenrydev.com/projects/mealPlanner/client/index.html",
       image: {
         URL: "../media/Meal Planner.png",
         altText: "Meal Planner Image",
@@ -47,6 +47,17 @@ const gamesList = [
       width: 1000,
       height: 800,
     },
+    {
+	name: "Hangman",
+	description: "This was a fun, quick project I made for a child who loves cars, videogames, and watching YouTube videos.",
+	image: {
+	   URL: "",
+	   altText: "Hangman image."
+    	},
+	link: "https://danhenrydev.com/projects/hangman/client/index.html",
+	width: 1000,
+	height: 800
+	},
     {
       name: "Zorkington",
       description:
