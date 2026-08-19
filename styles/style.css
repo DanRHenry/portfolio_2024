@@ -1,102 +1,147 @@
+/* https://www.w3schools.com/howto/howto_css_menu_icon.asp */
 * {
   background-color: black;
   color: gray;
   user-select: none;
+  margin: 0;
 }
 
-@media (orientation: portrait) {
-  #navbar {
-    display: flex;
-    flex-direction: row;
-    margin-left: 1em;
-  }
-
-  #categories {
-    margin-left: 1em;
-    margin-right: 2em;
-    width: 7em;
-    max-width: 15vw;
-  }
-
-  .navbar_items {
-    margin-top: 0.25em;
-  }
-
-  .navbar_items:hover {
-    color: white;
-    cursor: pointer;
-    text-indent: 1em;
-  }
-
-  #submenu {
-    display: flex;
-    flex-direction: column;
-    margin-top: 1em;
-  }
-
-  .navbar_items_children {
-    margin-top: 0.25em;
-    font-size: large;
-    text-decoration: none;
-  }
-
-  .navbar_items_children:hover {
-    color: white;
-    cursor: pointer;
-    /* font-size: x-large; */
-  }
-
-  #descriptionWindow {
-    margin-left: 10vw;
-    margin-right: 10vw;
-    margin-top: 2em;
-  }
+body {
+  /* min-height: 100vh; */
+  /* min-width: 100vw; */
+  transition: padding 1s ease;
 }
 
-
-@media (orientation: landscape) {
-  #categories {
-    display: flex;
-    flex-direction: column;
-    margin-left: 1em;
-    margin-right: 2em;
-    width: 7em;
-    max-width: 15vw;
-  }
-
-  .navbar_items {
-    display: inline;
-    font-size: x-large;
-  }
-
-  #submenu {
-    margin-top: 1em;
-    margin-left: 3em;
-    display: flex;
-    flex-direction: column;
-    font-size: x-large;
-    width: fit-content;
-  }
-
-  #submenu > a {
-    width: fit-content;
-    text-decoration: none;
-  }
-
-  #submenu > a:hover, #submenu > a:active {
-    color: white;
-  }
-
-  #descriptionWindow {
-    margin-left: 10vw;
-    margin-left: 6em;
-
-    margin-right: 10vw;
-    margin-top: 2em;
-    font-size: x-large;
-  }
-
+#navToggleBtn > div {
+  width: 35px;
+  height: 5px;
+  background-color: #333;
+  margin: 6px 0;
+  transition: 0.2s;
 }
+
+.openBurgerBtn1 {
+  background-color: red;
+  transform: translate(0, 11px) rotate(-45deg);
+}
+
+.openBurgerBtn2 {
+  background-color: white;
+  opacity: 0;
+}
+
+.openBurgerBtn3 {
+  background-color: blue;
+  transform: translate(0, -11px) rotate(45deg);
+}
+
+.categories {
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.categories:hover {
+  color: white;
+}
+
+.categories > * {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.categories > *:hover {
+  padding-left: 1.5rem;
+}
+
+.closed {
+  overflow-y: hidden;
+}
+
+.open {
+  overflow-y: hidden;
+}
+#contact{
+cursor: pointer;
+}
+
+#contact:hover{
+  color: white;
+}
+
+#contactFormContainer > form {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  margin: auto;
+  cursor: cell;
+  /* border: 2px solid red; */
+}
+
+#contactFormContainer > form > input,
+#contactFormContainer > form > textarea {
+  background-color: white;
+}
+
+#contactSubmitBtn {
+  width: fit-content;
+  margin: auto;
+  background-color: whitesmoke;
+  color: black;
+}
+
+#contactSubmitBtn:hover {
+  cursor: pointer;
+  color: green;
+}
+
+textarea {
+  height: 4rem;
+  min-height: fit-content;
+}
+
+#drawingsContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.drawings{
+  /* width: 40%; */
+  max-width: 80vw;
+  max-height: 80vh;
+  margin-top: 1rem;
+  /* margin: 0 1rem 0 1rem; */
+  /* margin: auto; */
+  background-color: red;
+  overflow: hidden;
+  /* padding: 10%; */
+}
+
+img{
+  max-width: 100%;
+  border-radius: 1em;
+}
+
+#subcategoryWindow{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* text-align: center; */
+}
+
+#subcategoryWindow > a{
+  font-size: xx-large;
+  /* color: red; */
+  text-decoration: none;
+  font-style: italic;
+}
+
+#subcategoryWindow > a:hover{
+  color: white;
+}
+
+/* 
 
 #contentImage {
   margin-top: 1em;
@@ -129,4 +174,4 @@ button:active {
     border-left-color: rgb(110, 109, 109);
     border-bottom-color: rgb(232, 232, 232);
     border-right-color: rgb(232, 232, 232);
-}
+} */
