@@ -1,7 +1,7 @@
 require("dotenv").config()
 const express = require("express")
 const app = express()
-const port = 2000
+const port = process.env.PORT
 
 const storageController = require("./controllers/storage.controller")
 // const fs = require("fs")
